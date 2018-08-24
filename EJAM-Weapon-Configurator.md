@@ -1,0 +1,3 @@
+- UI
+- Multi-string search
+- Copy pasting
