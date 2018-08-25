@@ -1,7 +1,7 @@
-- [Launching](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator/_edit#launching)
-- [Searching](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator/_edit#searching)
-- [Configuring](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator/_edit#configuring)
-- [Setup server](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator/_edit#setup-server)
+- [Launching](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator#launching)
+- [Searching](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator#searching)
+- [Configuring](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator#configuring)
+- [Setup server](https://github.com/10Dozen/dzn_EJAM/wiki/EJAM-Weapon-Configurator#setup-server)
 
 ### Launching
 
