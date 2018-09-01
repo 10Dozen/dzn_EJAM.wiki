@@ -21,7 +21,7 @@ Select weapon to configure and drag sliders to positions you want. When ready - 
 | :--- | :--- |
 | `SAVE` | Save current weapon configuration to `Weapon settings` CBA setting |
 | `COPY` | Copy current weapon configuration (also copies to clipboard) |
-| `PASTE` | Allpies and saves previously copied weapon config to current weapon. You can also apply copied settings by double clicking weapon names in the list.  |
+| `PASTE` | Aplies and saves previously copied weapon config to current weapon. You can also apply copied settings by double clicking weapon names in the list.  |
 | `RESET` | Resets current weapon configuration and removes weapon from `Weapon settings` |
 
 When done - click `CLOSE` button - all settings already saved in Addon Settings.
