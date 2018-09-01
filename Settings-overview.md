@@ -1,4 +1,4 @@
-dzn Extended Jamming (EJAM) may be run in 3 configurations and addon settings will be counted differently:
+dzn Extended Jamming (EJAM) may be run in 2.5 configurations and addon settings will be counted differently:
 
 | | No ACE / ACE without Overheating | ACE with Overheating |
 | --- | --- | --- |
