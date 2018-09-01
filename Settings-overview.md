@@ -15,7 +15,7 @@ dzn Extended Jamming (EJAM) may be run in 2.5 configurations and addon settings 
 
 | Setting | Variable | Description |
 | :--- | :--- | :--- |
-| **Unjam via EJAM only**| `dzn_EJAM_Force` | when enabled - prevent unjamming via ACE actions and make EJAM's system mandatory for use. |
+| **Unjam via EJAM only**| `dzn_EJAM_Force` | When enabled - prevent unjamming via ACE actions and make EJAM's system mandatory for use. |
 | **Override jam chance** | `dzn_EJAM_ForceOverallChance` | Force usage of EJAM settings over ACE |
 | **Overall jam chance** | `dzn_EJAM_OverallChanceSetting` | Chance in % for any primary weapon to jam when fired. Used for weapons without specific configuration. |
 | **(Chance of) <malfunction>** | `dzn_EJAM_<malfunction>_ChanceSettings` | Frequency of specific malfunction on jam |
