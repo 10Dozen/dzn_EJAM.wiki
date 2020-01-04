@@ -6,7 +6,7 @@ dzn Extended Jamming (EJAM) may be run in 2.5 configurations and addon settings 
 | Addon Settings:  |
 | `Unjam via EJAM only` | Always used | Overrides ACE |
 | `Override jam chance` | Always used | Overrides ACE |
-| `Overall jam chance` | Always used | Overrides ACE if `Override jam chance` enabled |
+| `Overall jam chance` | Always used | Overrides ACE if `Override jam chance` enabled: <br> if setting is False - only ACE's jam event occurs; <br>if setting is True - both ACE and EJAM jam events occurs (by overheat and by random in range defined by `Overall jam chance`)  |
 | `(Chance of) <malfunction>` | Always used | Always used |
 | `Subsonic ammunition penalty` | Always used | Used if `Override jam chance` enabled |
 | `Weapon settings` | Always used | Used if `Override jam chance` enabled |
