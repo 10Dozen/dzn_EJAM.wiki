@@ -7,14 +7,14 @@
 
 To open EJAM Weapon Configurator open scripting console and execute: `call dzn_EJAM_Configure`
 <br>After closing the console Configurator window will be displayed:
-![](https://github.com/10Dozen/dzn_EJAM/blob/master/Source/20180825013447_1.jpg?raw=true)
+![](https://raw.githubusercontent.com/10Dozen/dzn_EJAM/master/source/resources/20180825013447_1.jpg?raw=true)
 
 ### Searching
 Type weapon name in "Filter..." field and press Enter (or NumEnter) to start searching.
 <br>You may search several names same time by using `|` symbol between options, e.g.: `M16A1|M16A2|M60` - will result in filtering by `M16A1`, `M16A2` and `M60` strings and return all primary weapons that contain given strings in the name.
 
 ### Configuring
-![](https://github.com/10Dozen/dzn_EJAM/blob/master/Source/20180825013549_1.jpg?raw=true)
+![](https://raw.githubusercontent.com/10Dozen/dzn_EJAM/master/source/resources/20180825013549_1.jpg?raw=true)
 Select weapon to configure and drag sliders to positions you want. When ready - click button:
 
 | Button | Description |
