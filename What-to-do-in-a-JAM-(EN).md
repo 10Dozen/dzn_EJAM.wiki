@@ -5,7 +5,7 @@ Round was not picked from magazine for some reason (magazine malfunction, dirt, 
 #### How to detect:
 All looks fins (bolt is closed), but no round in chamber.
 #### What to do:
-Cycle weapon (pull bolt)
+Cycle weapon (pull bolt) until round chambered.
 
 ***
 
