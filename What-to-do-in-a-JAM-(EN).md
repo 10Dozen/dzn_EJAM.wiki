@@ -31,7 +31,7 @@ Cycle weapon (pull bolt) to remove 'bad' round and to chamber new one.
 
 ### Fail to extract
 #### Reason:
-Failed to fully extract empty case from chamber (e.g. case was dammaged or stucked in the chamber due to high temperatures).
+Failed to fully extract empty case from chamber (e.g. case was dammaged or stucked in the chamber).
 #### How to detect:
 Bolt not closed, round is in the chamber (case not ejected). 
 #### What to do:
