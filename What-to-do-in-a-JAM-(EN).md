@@ -3,7 +3,7 @@ Currently mod bring 5 types of malfunctions:
 #### Reason:
 Round was not picked from magazine for some reason (magazine malfunction, dirt, etc.)
 #### How to detect:
-All looks fins (bolt is closed), but no round in chamber.
+All looks fine (bolt is closed), but no round in chamber.
 #### What to do:
 Cycle weapon (pull bolt) until round chambered.
 
@@ -23,7 +23,7 @@ Detach mag, open bolt and try to remove stuck round. Then attach mag and cycle w
 #### Reason:
 Round was chambered, but striker failed to hit primer properly or primer failed to ignite powder.
 #### How to detect:
-All looks fins (bolt is closed), round in chamber, but no shot.
+All looks fine (bolt is closed), round in chamber, but no shot.
 #### What to do:
 Cycle weapon (pull bolt) to remove 'bad' round and to chamber new one.
 
