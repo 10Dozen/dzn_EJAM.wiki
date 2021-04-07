@@ -35,7 +35,7 @@ Failed to fully extract empty case from chamber (e.g. case was dammaged or stuck
 #### How to detect:
 Bolt not closed, round is in the chamber (case not ejected). 
 #### What to do:
-Detach mag, open bolt and try to clear chamber. Once removed - attach mag and cycle weapon.
+Detach mag, open bolt and try to clean chamber. Once removed - attach mag and cycle weapon.
 
 ***
 
